@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+body{
+    background-color: rgb(12, 7, 63);
+    /* background-color: rgb(232, 231, 236); */
+    color: aliceblue;
+
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 80%;
+    padding: 20px 10%;
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar a{
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 30px;
+}
+
+.navbar a:hover{
+    color: blue;
+
+}
+
+.home {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.home-content{
+    max-width: 600px;
+}
+
+.home-content h1{
+    font-size: 56px;
+    font-weight: 700;
+}
+
+.home-content h2{
+    font-size: 32px;
+    font-weight: 700;
+    color: aqua;
+}
+
+.home-content p{
+    font-size: 16px;
+    
+}
+
+.home-content .btn-box {
+    width: 300px;
+    height: 50px;
+    background: yellow;
+
+}
+
+.btn-box a{
+    width: 150px;
+    height: 100%;
+    background: rgb(100, 219, 235) ;
+    text-decoration: none;
+    border: 2px solid ;
+    border-radius: 8px;
+    font-size: 19px;
+    color: black;
+
+}
